@@ -1,0 +1,17 @@
+{
+  "name": "minecraft-ai-chat-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A Minecraft Java bot that follows safe, allowlisted commands from chat using an OpenAI-compatible AI API.",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mineflayer": "^4.26.0",
+    "mineflayer-pathfinder": "^2.4.5"
+  }
+}
